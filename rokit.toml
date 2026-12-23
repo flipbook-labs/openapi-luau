@@ -4,7 +4,7 @@
 # New tools can be added by running `rokit add <tool>` in a terminal.
 
 [tools]
-lute = "luau-lang/lute@1.0.1-nightly.20261117"
-luau-lsp = "JohnnyMorganz/luau-lsp@1.70.1"
-stylua = "JohnnyMorganz/stylua@2.5.2"
-changewrite = "flipbook-labs/changewrite@0.16.0"
+lute = "luau-lang/lute@1.0.1-nightly.20261219"
+luau-lsp = "JohnnyMorganz/luau-lsp@1.71.0"
+stylua = "JohnnyMorganz/StyLua@2.7.0"
+changewrite = "flipbook-labs/changewrite@0.17.1"

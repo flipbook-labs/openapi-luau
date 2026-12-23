@@ -9,12 +9,19 @@ local process = require("@std/process")
 	The following issue tracks removing that requirement:
 	https://github.com/flipbook-labs/flipbook/issues/694
 ]]
-local result = process.run({
+local args = {
 	"lute",
 	"pkg",
 	"install",
 	"--vendor",
-}, {
+}
+-- Lute passes the script path as the first element of `...`.
+local scriptArgs = { ... }
+for index = 2, #scriptArgs do
+	table.insert(args, scriptArgs[index])
+end
+
+local result = process.run(args, {
 	stdio = "inherit",
 })
 assert(result.ok, "lute pkg install failed")
