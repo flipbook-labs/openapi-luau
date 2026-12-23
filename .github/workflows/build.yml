@@ -32,7 +32,7 @@ jobs:
       # the CLI, and vendoring code-quality's transitive roblox-api-lints hits
       # Windows MAX_PATH under Lute's store layout (code-quality#73).
       - name: Install dependencies
-        run: lute pkg install --vendor --exclude-dev --locked
+        run: lute run install --exclude-dev --locked
 
       - name: Build openapi-luau
         run: lute run build
