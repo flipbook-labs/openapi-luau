@@ -6,18 +6,28 @@ return {
     ["openapi-runtime"] = "openapi-runtime",
   },
   devDependencies = {
-    ["agent-skills"] = "agent-skills@v0.9.0",
-    ["code-quality"] = "code-quality@v0.8.0",
-    ["flipbook-batteries"] = "flipbook-batteries@v0.13.1",
+    ["agent-skills"] = "agent-skills@v0.10.1",
+    ["code-quality"] = "code-quality@v0.11.0",
+    ["flipbook-batteries"] = "flipbook-batteries@v0.14.0",
   },
   packages = {
-    ["agent-skills@v0.9.0"] = {
-      installPath = "@pkg/agent-skills--github-9a5fa281b004edd0a2d24adfca334a5b9f2dc7230401fbbbd8816c81f971a3ed@804154a299a822408d869b0fb3ddf8f067488e71b1fc705dcf6aeb1e17959e15/.",
+    ["agent-skills@v0.10.1"] = {
+      installPath = "@pkg/agent-skills--github-9a5fa281b004edd0a2d24adfca334a5b9f2dc7230401fbbbd8816c81f971a3ed@cc11aa07ce2940d9ae918891dd515f754185c3d4e2311fb2fca23b6bb046ef7b/.",
       name = "agent-skills",
-      rev = "v0.9.0",
+      rev = "v0.10.1",
       source = "https://github.com/flipbook-labs/agent-skills",
       sourceKind = "github",
       dependencies = {},
+    },
+    ["archivist@v0.3.1"] = {
+      installPath = "@pkg/archivist--github-dc96cda73d8887932ad2546f1f9df0f81dbec0be73dde4f1b1dff46effc662ab@245b3e17e57deeaa008d767d0e8e8a4600ce59a712b55ef3dc2a96c81aaf0a20/.",
+      name = "archivist",
+      rev = "v0.3.1",
+      source = "https://github.com/flipbook-labs/archivist",
+      sourceKind = "github",
+      dependencies = {
+        batteries = "batteries@v1.0.1-nightly.20261115",
+      },
     },
     ["batteries@v1.0.1-nightly.20261115"] = {
       installPath = "@pkg/lute--github-6e87d56ef86974ca90629c5ef7ab70e40b102f8210ee178dc95916f940d6854e@6dba55fa3cf083d10fb5dcb54a22cb87d3d11735a512215b835f33d3c571033d/batteries",
@@ -28,21 +38,25 @@ return {
       target = "batteries",
       dependencies = {},
     },
-    ["code-quality@v0.8.0"] = {
-      installPath = "@pkg/code-quality--github-1234fc23be7b191af0dfcb12c5bcd80ec53c2a90ee282c59e48cdfd534b41adb@cf7e01d12b432dc13b6ec03bbd566fb70f92d1a604902f5bb27ca2228415b13b/.",
+    ["code-quality@v0.11.0"] = {
+      installPath = "@pkg/code-quality--github-1234fc23be7b191af0dfcb12c5bcd80ec53c2a90ee282c59e48cdfd534b41adb@51ac5f9fbf92fc2403bc0d5676c92b5999c2920cd521c818cd5f56c3e8cfe940/workspace/code-quality",
       name = "code-quality",
-      rev = "v0.8.0",
+      rev = "v0.11.0",
       source = "https://github.com/flipbook-labs/code-quality",
       sourceKind = "github",
-      dependencies = {},
+      target = "workspace/code-quality",
+      dependencies = {
+        ["roblox-api-lints"] = "roblox-api-lints@456484168ad03415ea335c1f5e3ed11c358488da",
+      },
     },
-    ["flipbook-batteries@v0.13.1"] = {
-      installPath = "@pkg/flipbook-batteries--github-cd561061b96224c3881d0f76944a9bb8bad2d09ff72e9e09eb3cfaa2e62b6613@2d93695b49e4bf001597267620df22e26d5d15ad61c54a3bb66b60826b4f1c47/.",
+    ["flipbook-batteries@v0.14.0"] = {
+      installPath = "@pkg/flipbook-batteries--github-cd561061b96224c3881d0f76944a9bb8bad2d09ff72e9e09eb3cfaa2e62b6613@dee5f0132d85bca2244cd4ef0ae10120df5cabb70559c8009fa5e07a891bc18b/.",
       name = "flipbook-batteries",
-      rev = "v0.13.1",
+      rev = "v0.14.0",
       source = "https://github.com/flipbook-labs/flipbook-batteries",
       sourceKind = "github",
       dependencies = {
+        archivist = "archivist@v0.3.1",
         batteries = "batteries@v1.0.1-nightly.20261115",
       },
     },
@@ -71,6 +85,14 @@ return {
       sourceKind = "path",
       dependencies = {},
       devDependencies = {},
+    },
+    ["roblox-api-lints@456484168ad03415ea335c1f5e3ed11c358488da"] = {
+      installPath = "@pkg/roblox-api-lints--github-b11316cbb91abcc42429e3014e475d27afc87ae1f9fd1a21336500c029173ebb@a51f177dc2c3a418f3663aa7a8c831d5feaa69b6671223f60d32ee936d81529e/src",
+      name = "roblox-api-lints",
+      rev = "456484168ad03415ea335c1f5e3ed11c358488da",
+      source = "https://github.com/Roblox/roblox-api-lints",
+      sourceKind = "github",
+      dependencies = {},
     },
   },
 }
