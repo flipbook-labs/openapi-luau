@@ -15,8 +15,10 @@ local args = {
 	"install",
 	"--vendor",
 }
-for _, arg in { ... } do
-	table.insert(args, arg)
+-- Lute passes the script path as the first element of `...`.
+local scriptArgs = { ... }
+for index = 2, #scriptArgs do
+	table.insert(args, scriptArgs[index])
 end
 
 local result = process.run(args, {
